@@ -1,0 +1,6 @@
+{
+  "name": "Praat Studio",
+  "description": "Acoustic phonetics, speech analysis, live microphone capture, TextGrid annotation, synthesis, and scripting studio for Android.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
